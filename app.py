@@ -5,6 +5,7 @@ from email.message import EmailMessage
 from datetime import datetime, timezone
 from io import BytesIO, StringIO
 from zoneinfo import ZoneInfo
+import textwrap
 
 import qrcode
 import streamlit as st
@@ -111,8 +112,7 @@ def send_ready_email(order):
     message["Subject"] = "Your Pancake Station order is ready! 🥞"
     message["From"] = sender
     message["To"] = recipient
-    message.set_content(
-        f"""
+    message.set_content(textwrap.dedent(f"""\
     Hi {order.get('name', 'there')}! 🥞
     
     Your pancake order #{order.get('id')} is READY! 🎉
@@ -124,8 +124,7 @@ def send_ready_email(order):
     Happy New Year! ✨
     
     The Pancake Station
-    """
-    )
+    """))
 
     context = ssl.create_default_context()
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=context) as server:
