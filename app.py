@@ -26,13 +26,11 @@ st.set_page_config(
 BAHRAIN_TZ = ZoneInfo("Asia/Bahrain")
 
 SAUCES = [
-    "Nutella", "Milk chocolate", "White chocolate", "Maple syrup",
-    "Caramel", "Strawberry sauce", "Lotus/Biscoff sauce",
+    "Nutella", "Maple syrup",
 ]
 TOPPINGS = [
-    "Strawberries", "Banana", "Blueberries", "Oreo",
-    "Chocolate chips", "Sprinkles", "Crushed nuts",
-    "Whipped cream", "Marshmallows", "Lotus/Biscoff crumbs",
+    "Strawberries", "Blueberries", "Sprinkles", "Crushed nuts",
+    "Whipped cream", "Marshmallows",
 ]
 STATUSES = ["Pending", "Preparing", "Ready", "Collected"]
 
