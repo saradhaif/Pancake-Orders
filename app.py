@@ -518,10 +518,10 @@ else:
         pancakes = st.number_input(
             "How many pancakes? *",
             min_value=1,
-            max_value=30,
+            max_value=6,
             value=3,
             step=1,
-            help="Choose between 1 and 30 pancakes.",
+            help="Choose between 1 and 6 pancakes.",
         )
 
         st.markdown('<div class="form-section-title">03 · Make it delicious</div>', unsafe_allow_html=True)
