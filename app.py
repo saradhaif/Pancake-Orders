@@ -510,13 +510,11 @@ else:
     """, unsafe_allow_html=True)
 
     with st.form("pancake_order_form", clear_on_submit=True):
-        st.markdown('<div class="form-section-title">01 · Your details</div>', unsafe_allow_html=True)
         name = st.text_input("Your name *", placeholder="What should we call you?")
         email = st.text_input("Email address *", placeholder="you@example.com", help="We’ll email you when your order is ready.")
 
-        st.markdown('<div class="form-section-title">02 · Your pancake stack</div>', unsafe_allow_html=True)
         pancakes = st.number_input(
-            "How many pancakes? *",
+            "How many pancakes would you like?",
             min_value=1,
             max_value=6,
             value=3,
@@ -524,7 +522,6 @@ else:
             help="Choose between 1 and 6 pancakes.",
         )
 
-        st.markdown('<div class="form-section-title">03 · Make it delicious</div>', unsafe_allow_html=True)
         sauces = st.multiselect(
             "Choose your sauce(s)",
             SAUCES,
@@ -536,13 +533,11 @@ else:
             placeholder="Tap to choose your toppings",
         )
 
-        st.markdown('<div class="form-section-title">04 · The little details</div>', unsafe_allow_html=True)
         notes = st.text_area(
             "Special instructions (optional)",
             placeholder="Allergies, sauce on the side, or anything else we should know…",
             max_chars=250,
         )
-        st.caption("Your order will be sent directly to our pancake kitchen.")
         submitted = st.form_submit_button(
             "🥞  Place my order",
             type="primary",
@@ -567,7 +562,7 @@ else:
 
     if st.session_state.get("last_order_id"):
         st.success(
-            f"Your order has been received, {st.session_state['last_order_name']}! "
+            f"Your order has been received! "
             f"Your order number is #{st.session_state['last_order_id']:03d}. "
             "Please wait for the kitchen to prepare it."
         )
@@ -575,7 +570,6 @@ else:
 
     st.markdown("---")
     st.markdown(
-        "<p class='small-note'>Made with 🥞 and a little extra love. "
-        "Please submit one order per person.</p>",
+        "<p class='small-note'>Made with love.</p>",
         unsafe_allow_html=True,
     )
