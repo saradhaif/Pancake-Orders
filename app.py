@@ -112,12 +112,12 @@ def send_ready_email(order):
     message["From"] = sender
     message["To"] = recipient
     message.set_content(
-        f"Hi {order.get('name', 'there')}!\\n\\n"
-        f"Your Pancake Station order #{order.get('id')} is ready for collection.\\n"
-        "Please come to the Pancake Station to collect your pancakes.\\n\\n"
-        "Happy New Year! 🎉\\n"
-        "The Pancake Station"
-    )
+    f"Hi {order.get('name', 'there')}!\n\n"
+    f"Your Pancake Station order #{order.get('id')} is ready for collection.\n\n"
+    "Please come to the Pancake Station to collect your pancakes.\n\n"
+    "Happy New Year! 🎉\n"
+    "The Pancake Station"
+)
 
     context = ssl.create_default_context()
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=context) as server:
@@ -328,9 +328,7 @@ apply_style()
 
 st.markdown("""
 <div class="hero">
-  <div class="hero-kicker">Made fresh · Made your way</div>
   <h1>The Pancake Station 🥞</h1>
-  <p>Build your perfect stack. We’ll take care of the delicious part.</p>
 </div>
 """, unsafe_allow_html=True)
 
