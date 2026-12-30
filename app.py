@@ -570,7 +570,6 @@ else:
 
     st.markdown("---")
     st.markdown(
-        "<p class='small-note'>Made with love.</p>",
-        <p class='small-note'>By Sara & Fatima.</p>"
+        "<p class='small-note'>Made with love.</p>", "<p class='small-note'>By Sara & Fatima.</p>"
         unsafe_allow_html=True,
     )
