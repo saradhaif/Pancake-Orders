@@ -111,10 +111,7 @@ def send_ready_email(order):
     message["To"] = recipient
     message.set_content(
     f"Hi {order.get('name', 'there')}!\n\n"
-    f"Your Pancake Station order #{order.get('id')} is ready for collection.\n\n"
-    "Please come to the Pancake Station to collect your pancakes.\n\n"
-    "Happy New Year! 🎉\n"
-    "The Pancake Station"
+    f"Your pancake order #{order.get('id')} is ready for collection.\n\n"
 )
 
     context = ssl.create_default_context()
