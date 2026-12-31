@@ -29,7 +29,7 @@ SAUCES = [
 ]
 TOPPINGS = [
     "Strawberries", "Blueberries", "Crushed Diagestive",
-    "Crushed Oreos", "Crushed Nuts",
+    "Crushed Oreos",
 ]
 STATUSES = ["Pending", "Preparing", "Ready", "Collected"]
 
